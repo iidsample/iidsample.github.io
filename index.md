@@ -1,11 +1,6 @@
 --- 
 layout: default 
 ---
-<div class="job-banner">
-  <strong>I am on the academic job market this cycle.</strong>
-  Application materials: <a href="/files/cv.pdf">CV</a> · <a href="/files/SA_ResearchStatement.pdf">Research statement</a> · <a href="/files/SA_TeachingStatement.pdf">Teaching statement</a>
-</div>
-
 <!--# About Me-->
 I am a postdoctoral researcher at UT Austin, where I work with [Aditya Akella](https://www.cs.utexas.edu/~akella/) as part of [LDOS](https://ldos.utexas.edu/).
 
@@ -15,6 +10,11 @@ I received my PhD from UW-Madison, advised by [Dimitris Papailiopoulos](https://
 
 
 During my time in Madison, when I was not being a grad student, I very likely was racing keelboats on [Lake Mendota](https://www.mendotayc.org/racing) or alpine skiing in the winters. I also doubled up as a sailing instructor at the UW-Madison's Hoofers Sailing club. Since moving to Austin, I have been racing keelboats on Lake Travis and teaching sailing with Austin Yacht club, while my ski's languish.
+
+<div class="job-banner">
+  <strong>I am on the academic job market this cycle.</strong>
+  Application materials: <a href="/files/cv.pdf">CV</a> · <a href="/files/SA_ResearchStatement.pdf">Research statement</a> · <a href="/files/SA_TeachingStatement.pdf">Teaching statement</a>
+</div>
 
 ### Teaching
 CS 395T, [Principles of Learned Systems](/cs395t)
