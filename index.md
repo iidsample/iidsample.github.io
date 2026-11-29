@@ -1,8 +1,13 @@
 --- 
 layout: default 
 ---
+<div class="job-banner">
+  <strong>I am on the academic job market this cycle.</strong>
+  Application materials: <a href="/files/cv.pdf">CV</a> · <a href="/files/SA_ResearchStatement.pdf">Research statement</a> · <a href="/files/SA_TeachingStatement.pdf">Teaching statement</a>
+</div>
+
 <!--# About Me-->
-I am a postdoctoral researcher at UT Austin, where I work with [Aditya Akella](https://www.cs.utexas.edu/~akella/) as part of [LDOS](https://ldos.utexas.edu/). **I am on the academic job market this cycle.** My application materials: [CV](/files/cv.pdf) · [Research statement](/files/SA_ResearchStatement.pdf) · [Teaching statement](/files/SA_TeachingStatement.pdf)
+I am a postdoctoral researcher at UT Austin, where I work with [Aditya Akella](https://www.cs.utexas.edu/~akella/) as part of [LDOS](https://ldos.utexas.edu/).
 
 I build systems for machine learning across the stack, from training and serving systems down to the operating system and hardware, with a current focus on serving agentic applications. My work on agentic serving is being commercialized at [Canyon Code](https://canyoncode.ai/), where I am Chief Architect.
 

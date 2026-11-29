@@ -107,6 +107,21 @@ aside {
 		}
 	}
 }
+/* Job-market banner on the home page */
+
+.job-banner {
+	background: $light;
+	border-left: 4px solid $link-color;
+	border-radius: 4px;
+	padding: 14px 18px;
+	margin: 0 0 28px;
+	strong {
+		display: block;
+		font-family: $heading-font;
+		font-size: 1.15em;
+		color: $heading-font-color;
+	}
+}
 footer {
 	text-align: center;
 	padding: 40px;
