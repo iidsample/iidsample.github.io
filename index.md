@@ -3,6 +3,7 @@ layout: default
 ---
 <!--# About Me-->
 I am a postdoctoral researcher at UT Austin, where I work with [Aditya Akella](https://www.cs.utexas.edu/~akella/) as part of [LDOS](https://ldos.utexas.edu/). **I am on the academic job market this cycle.** My application materials: [CV](/files/cv.pdf) · [Research statement](/files/SA_ResearchStatement.pdf)
+
 I build systems for machine learning across the stack, from training and serving systems down to the operating system and hardware, with a current focus on serving agentic applications. My work on agentic serving is being commercialized at [Canyon Code](https://canyoncode.ai/), where I am Chief Architect.
 
 I received my PhD from UW-Madison, advised by [Dimitris Papailiopoulos](https://papail.io/) and [Shivaram Venkataraman](https://shivaram.org/). During my PhD I was fortunate to intern with Bilge Acun at FAIR, Amar Phanishayee at Microsoft Research and Yucheng Low at Apple.
