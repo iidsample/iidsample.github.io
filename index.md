@@ -13,14 +13,38 @@ During my time in Madison, when I was not being a grad student, I very likely wa
 CS 395T, [Principles of Learned Systems](/cs395t)
 
 ### Awards 
+* ESA: Improving GPU Utilization with Elastic Isolation for ML Inference Services won the Best Paper Award at PACT'26
 * [Decoding Speculative Decoding](https://arxiv.org/abs/2402.01528) won NAACL'25 SAC Award (9 papers out of 638 accepted)
 * Selected as 2024 [Machine Learning and Systems Rising Star](https://mlcommons.org/2024/06/2024-mlc-rising-stars/)
+* [Everything Everywhere All at Once](https://arxiv.org/abs/2410.05603) selected as a Spotlight at ICML'25 (top 2.6% of submissions)
 
 
 #### Publications 
-* Nalar: An agent serving framework <br />
-*Marco Laju*, *Donghyun Son*, **Saurabh Agarwal**, *Nitin Kedia*, *Myungjin Lee*, *Jayanth Srinivasa*, *Aditya Akella*.
+* HyperGen: Empowering Ultra-high-resolution Video Generation Framework with Sketch-Tile Collaboration <br />
+*F Ye*, *Z Zhao*, *Y Mu*, *J Shen*, *R Li*, *K Wang*, ***S Agarwal***, *M Lee*, *T Cao*, *A Akella*, *A Krishnamurthy*, *E Ng*, *Z Tu*, *Y Wang*. **PPoPP'27** <br />
+
+* ESA: Improving GPU Utilization with Elastic Isolation for ML Inference Services <br />
+*T Kim*, ***S Agarwal***, *R Ausavarungnirun*, *J Gandhi*, *C J Rossbach*. **PACT'26, Best Paper Award** <br />
+
+* One Threshold Is Not Enough: Prompt-Invariant Caching Schedules for Video Diffusion <br />
+*Om Agrawal*, **Saurabh Agarwal**, *Aditya Akella*.
+[[preprint](https://arxiv.org/abs/2607.12358)] <br />
+
+* Sangam: Efficiently Serving Diffusion LLMs with the AR Stack <br />
+*Nitin Kedia*, **Saurabh Agarwal**, *Myungjin Lee*, *Aditya Akella*.
+[[preprint](https://arxiv.org/abs/2607.04206)] <br />
+
+* CUCo: An Agentic Framework for Compute and Communication Co-design <br />
+*Yoga Sri Varshan Varadharajan*, *Bodun Hu*, **Saurabh Agarwal**, *Aditya Akella*.
+[[preprint](https://arxiv.org/abs/2603.02376)] <br />
+
+* Nalar: Workflow-Aware Management of Agentic Applications <br />
+**Saurabh Agarwal**, *Marco Laju*, *Donghyun Son*, *Nitin Kedia*, *Myungjin Lee*, *Jayanth Srinivasa*, *Aditya Akella*.
 [[preprint](https://arxiv.org/abs/2601.05109)] <br />
+
+* Software-Defined Agentic Serving <br />
+**Saurabh Agarwal**, *Marco Laju*, *Jayanth Srinivasa*, *Myungjin Lee*, *Aditya Akella*.
+[[preprint](https://arxiv.org/abs/2601.03197)] <br />
 
 * SYMPHONY: Improving Memory Management for LLM Inference Workloads <br />
 **Saurabh Agarwal**, *Bodun Hu*, *Anyong Mao*, *Aditya Akella*, *Shivaram Venkataraman*. **NSDI'26** <br />
@@ -29,16 +53,23 @@ CS 395T, [Principles of Learned Systems](/cs395t)
 * UNUM: A New Framework for Network Control. <br />
 *Jiayi Chen*, *Nihal Sharma*, *Debajit Chakraborty*, **Saurabh Agarwal**, *Jeffrey Zhou*, *Aditya Akella*, *Sanjay Shakkottai*. **NSDI'26** <br />
 
-* Patchwork: A Unified Framework for RAG Serving. <br />
-*Bodun Hu*, *Luis Pabon*, **Saurabh Agarwal**, *Myungjin Lee*, *Jayanth Srinivasa*, *Aditya Akella*. 
-[[preprint](https://arxiv.org/abs/2505.07833)]
+* OQueue: Observable Communication in Learning Directed Operating Systems <br />
+*A A Tewari*, *S Yadalam*, *A M Peters*, ***S Agarwal***, *A Akella*, *M M Swift*, *C J Rossbach*. **PACMI'25 (workshop at SOSP'25)** <br />
+
+* Tesserae: Scalable Placement Policies for Deep Learning Workloads <br />
+*Song Bian*, **Saurabh Agarwal**, *Md. Tareq Mahmood*, *Shivaram Venkataraman*.
+[[preprint](https://arxiv.org/abs/2508.04953)] <br />
+
+* Harmonia: End-to-End RAG Serving Optimization. <br />
+**Saurabh Agarwal**, *Bodun Hu*, *Luis Pabon*, *Myungjin Lee*, *Jayanth Srinivasa*, *Aditya Akella*. 
+[[preprint](https://arxiv.org/abs/2505.07833)] (an earlier version appeared as *Patchwork: A Unified Framework for RAG Serving*)
 
 * Decoding Speculative Decoding. <br />
 *M Yan*, ***S Agarwal***, *S Venkataraman*.
-[[paper](https://arxiv.org/abs/2402.01528)] **EMNLP'25 SAC Award, Oral** <br />
+[[paper](https://arxiv.org/abs/2402.01528)] **NAACL'25 SAC Award, Oral** <br />
 
 * Everything Everywhere All at Once: LLMs can In-Context Learn Multiple Tasks in Superposition <br />
-*Zheyang Xiong*, *Ziyang Cai*, *John Cooper*, *Albert Ge*, *Vasilis Papageorgiou*, *Zack Sifakis*, *Angeliki Giannou*, *Ziqian Lin*, *Liu Yang*, *Saurabh Agarwal*, *Grigorios Chrysos*, *Samet Oymak*, *Kangwook Lee*, *Dimitris Papailiopoulos* **ICML'25 Spotlight** <br />
+*Zheyang Xiong*, *Ziyang Cai*, *John Cooper*, *Albert Ge*, *Vasilis Papageorgiou*, *Zack Sifakis*, *Angeliki Giannou*, *Ziqian Lin*, *Liu Yang*, **Saurabh Agarwal**, *Grigorios Chrysos*, *Samet Oymak*, *Kangwook Lee*, *Dimitris Papailiopoulos* **ICML'25 Spotlight** <br />
 
 * StitchLLM: Serving LLMs, One Block at a Time. <br />
 *Bodun Hu*, *Shuozhe Li*, **Saurabh Agarwal**, *Myungjin Lee*, *Akshay Jajoo*, *Jiamin Li*, *Le Xu*, *Geon-Woo Kim*, *Donghyun Kim*, *Hong Xu*, *Amy Zhang*, *Aditya Akella*. **ACL 2025** <br />
