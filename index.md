@@ -2,9 +2,11 @@
 layout: default 
 ---
 <!--# About Me-->
-I am currently a part of [LDOS](https://ldos.utexas.edu/) at UT-Austin. 
-I graduated from UW-Madison, where I was Advised by [Dimitris Papailiopoulos](https://papail.io/) and [Shivaram Venkataraman](https://shivaram.org/) . 
-My research interests are primarily in Systems for Machine Learning, especially around distributed training and inference of ML workloads. During my PhD I have been very fortunate to intern with Bilge Acun at FAIR, Amar Phanishayee at Microsoft Research and Yucheng Low at Apple.
+I am a postdoctoral researcher at UT Austin, where I work with [Aditya Akella](https://www.cs.utexas.edu/~akella/) as part of [LDOS](https://ldos.utexas.edu/). **I am on the academic job market this cycle.** My application materials: [CV](/files/cv.pdf)
+
+I build systems for machine learning across the stack, from training and serving systems down to the operating system and hardware, with a current focus on serving agentic applications. My work on agentic serving is being commercialized at [Canyon Code](https://canyoncode.ai/), where I am Chief Architect.
+
+I received my PhD from UW-Madison, advised by [Dimitris Papailiopoulos](https://papail.io/) and [Shivaram Venkataraman](https://shivaram.org/). During my PhD I was fortunate to intern with Bilge Acun at FAIR, Amar Phanishayee at Microsoft Research and Yucheng Low at Apple.
 
 
 During my time in Madison, when I was not being a grad student, I very likely was racing keelboats on [Lake Mendota](https://www.mendotayc.org/racing) or alpine skiing in the winters. I also doubled up as a sailing instructor at the UW-Madison's Hoofers Sailing club. Since moving to Austin, I have been racing keelboats on Lake Travis and teaching sailing with Austin Yacht club, while my ski's languish.
@@ -46,7 +48,7 @@ CS 395T, [Principles of Learned Systems](/cs395t)
 **Saurabh Agarwal**, *Marco Laju*, *Jayanth Srinivasa*, *Myungjin Lee*, *Aditya Akella*.
 [[preprint](https://arxiv.org/abs/2601.03197)] <br />
 
-* SYMPHONY: Improving Memory Management for LLM Inference Workloads <br />
+* SYMPHONY: Enabling Compute-Memory Disaggregation in LLM Serving Systems <br />
 **Saurabh Agarwal**, *Bodun Hu*, *Anyong Mao*, *Aditya Akella*, *Shivaram Venkataraman*. **NSDI'26** <br />
 
 
@@ -97,7 +99,7 @@ CS 395T, [Principles of Learned Systems](/cs395t)
 [[paper](https://dl.acm.org/doi/10.1145/3600006.3613142)]
 
 * Pufferfish: Communication-efficient models at no extra cost. <br />
-*H Wang*, ***S Agarwal***, *D Papailiopoulos*. **MLSys'22**. <br />
+*H Wang*, ***S Agarwal***, *D Papailiopoulos*. **MLSys'21**. <br />
 [[paper](https://dl.acm.org/doi/10.1145/3600006.3613142)]
 
 * On the utility of Gradient compression <br />
@@ -113,7 +115,7 @@ CS 395T, [Principles of Learned Systems](/cs395t)
 [[paper](https://arxiv.org/abs/2102.01386)]
 
 * Attack of the tails: Yes, you really can backdoor federated learning. <br />
-*H Wang*, *K Sreenivasan*, *S Rajput*, *H Vishwakarma*, ***S Agarwal***, *J Sohn*, *K Lee*, *D Papailiopoulos*.  **Neurips'21**  <br />
+*H Wang*, *K Sreenivasan*, *S Rajput*, *H Vishwakarma*, ***S Agarwal***, *J Sohn*, *K Lee*, *D Papailiopoulos*.  **Neurips'20**  <br />
 [[paper](https://proceedings.neurips.cc/paper_files/paper/2020/hash/b8ffa41d4e492f0fad2f13e29e1762eb-Abstract.html)]
 
 
